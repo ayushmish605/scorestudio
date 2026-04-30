@@ -1,0 +1,102 @@
+/* @import must precede all directives per CSS spec */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --score-bg: #fafaf8;
+  --panel-bg: #f5f4f1;
+  --border-subtle: #e8e6e1;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: var(--score-bg);
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Score SVG ─────────────────────────────────────────── */
+.score-svg-container svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Score SVG measures — cursor pointer so users know they're clickable */
+.score-svg-container svg g {
+  cursor: pointer;
+}
+
+/* Injected SVG highlight rects (selection, hover, playback) have no interaction */
+.score-svg-container .ms-select-rect,
+.score-svg-container .ms-hover-rect,
+.score-svg-container .pb-active-rect {
+  pointer-events: none;
+}
+
+/* Active note highlight — green fill on note noteheads */
+.score-svg-container g.note-active use,
+.score-svg-container g.note-active path {
+  fill: rgba(16, 185, 129, 0.75);
+}
+
+/* Playback cursor — thin vertical red bar, Noteflight-style.
+ *
+ * - The element itself is the vertical line.
+ * - ::before draws a small downward-pointing arrowhead at the top.
+ * - Height & top are set in JS to span all simultaneously playing measures
+ *   (top staff to bottom staff) — see usePlayback.ts → updateCursorDom.
+ */
+.playback-cursor {
+  position: absolute;
+  width: 2px;
+  background: rgba(220, 38, 38, 0.85);
+  pointer-events: none;
+  border-radius: 1px;
+  box-shadow: 0 0 4px rgba(220, 38, 38, 0.35);
+  z-index: 10;
+  /* Smooth horizontal motion between poll intervals; no jerky jumps. */
+  transition: left 0.045s linear, height 0.045s linear, top 0.045s linear;
+}
+
+.playback-cursor::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top:  -2px;
+  width: 0;
+  height: 0;
+  border-left:   6px solid transparent;
+  border-right:  6px solid transparent;
+  border-top:    8px solid rgba(220, 38, 38, 0.95);
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,0.18));
+}
+
+/* ── Custom scrollbar ───────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "bach-minuet-g",
+    "title": "Minuet in G major",
+    "composer": "J.S. Bach",
+    "file": "/scores/demoScore.mei",
+    "key": "G major",
+    "meter": "3/4",
+    "bpm": 120,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "twinkle",
+    "title": "Twinkle Twinkle Little Star",
+    "composer": "Traditional",
+    "file": "/scores/library/twinkle.mei",
+    "key": "C major",
+    "meter": "4/4",
+    "bpm": 110,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "happy-birthday",
+    "title": "Happy Birthday to You",
+    "composer": "Traditional",
+    "file": "/scores/library/happy-birthday.mei",
+    "key": "G major",
+    "meter": "3/4",
+    "bpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "ode-to-joy",
+    "title": "Ode to Joy (Symphony No. 9)",
+    "composer": "L. van Beethoven",
+    "file": "/scores/library/ode-to-joy.mei",
+    "key": "D major",
+    "meter": "4/4",
+    "bpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "jingle-bells",
+    "title": "Jingle Bells",
+    "composer": "J.L. Pierpont",
+    "file": "/scores/library/jingle-bells.mei",
+    "key": "G major",
+    "meter": "4/4",
+    "bpm": 130,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "mary-lamb",
+    "title": "Mary Had a Little Lamb",
+    "composer": "Traditional",
+    "file": "/scores/library/mary-lamb.mei",
+    "key": "C major",
+    "meter": "4/4",
+    "bpm": 110,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "greensleeves",
+    "title": "Greensleeves",
+    "composer": "Traditional English",
+    "file": "/scores/library/greensleeves.mei",
+    "key": "A minor",
+    "meter": "3/4",
+    "bpm": 80,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "fur-elise",
+    "title": "Für Elise, WoO 59",
+    "composer": "L. van Beethoven",
+    "file": "/scores/library/fur-elise.mei",
+    "key": "A minor",
+    "meter": "3/8",
+    "bpm": 60,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "yankee-doodle",
+    "title": "Yankee Doodle",
+    "composer": "Traditional",
+    "file": "/scores/library/yankee-doodle.mei",
+    "key": "G major",
+    "meter": "4/4",
+    "bpm": 130,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "hot-cross-buns",
+    "title": "Hot Cross Buns",
+    "composer": "Traditional English",
+    "file": "/scores/library/hot-cross-buns.mei",
+    "key": "C major",
+    "meter": "4/4",
+    "bpm": 100,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "london-bridge",
+    "title": "London Bridge Is Falling Down",
+    "composer": "Traditional English",
+    "file": "/scores/library/london-bridge.mei",
+    "key": "G major",
+    "meter": "4/4",
+    "bpm": 110,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "string-quartet",
+    "title": "Eine Kleine Nachtmusik (excerpt)",
+    "composer": "W.A. Mozart",
+    "file": "/scores/library/string-quartet.mei",
+    "key": "G major",
+    "meter": "4/4",
+    "bpm": 124,
+    "difficulty": "intermediate",
+    "ensemble": "string quartet"
+  },
+  {
+    "id": "brass-fanfare",
+    "title": "Brass Fanfare",
+    "composer": "ScoreStudio Demo",
+    "file": "/scores/library/brass-fanfare.mei",
+    "key": "B♭ major",
+    "meter": "4/4",
+    "bpm": 108,
+    "difficulty": "intermediate",
+    "ensemble": "brass quintet"
+  },
+  {
+    "id": "chord-chart",
+    "title": "Folk Tune (lead sheet)",
+    "composer": "ScoreStudio Demo",
+    "file": "/scores/library/chord-chart.mei",
+    "key": "C major",
+    "meter": "4/4",
+    "bpm": 92,
+    "difficulty": "beginner",
+    "ensemble": "ukulele lead sheet"
+  }
+]

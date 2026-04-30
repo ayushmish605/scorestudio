@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Hot Cross Buns</title>
+        <composer>Traditional English</composer>
+      </titleStmt>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="4" meter.unit="4" key.sig="0">
+            <staffGrp symbol="brace" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2" label="Piano" midi.instrname="Piano"/>
+              <staffDef n="2" lines="5" clef.shape="F" clef.line="4" label=" "     midi.instrname="Piano"/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" xml:id="m1" left="rptstart">
+              <staff n="1"><layer n="1">
+                <note xml:id="n1-1" pname="b" oct="4" dur="4"><verse n="1"><syl>Hot</syl></verse></note>
+                <note xml:id="n1-2" pname="a" oct="4" dur="4"><verse n="1"><syl>cross</syl></verse></note>
+                <note xml:id="n1-3" pname="g" oct="4" dur="2"><verse n="1"><syl>buns</syl></verse></note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b1-1" pname="g" oct="2" dur="2"/><note xml:id="b1-2" pname="d" oct="3" dur="2"/>
+              </layer></staff>
+            </measure>
+            <measure n="2" xml:id="m2">
+              <staff n="1"><layer n="1">
+                <note xml:id="n2-1" pname="b" oct="4" dur="4"><verse n="1"><syl>Hot</syl></verse></note>
+                <note xml:id="n2-2" pname="a" oct="4" dur="4"><verse n="1"><syl>cross</syl></verse></note>
+                <note xml:id="n2-3" pname="g" oct="4" dur="2"><verse n="1"><syl>buns</syl></verse></note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b2-1" pname="g" oct="2" dur="2"/><note xml:id="b2-2" pname="d" oct="3" dur="2"/>
+              </layer></staff>
+            </measure>
+            <measure n="3" xml:id="m3">
+              <staff n="1"><layer n="1">
+                <note xml:id="n3-1" pname="g" oct="4" dur="8"><verse n="1"><syl>One</syl></verse></note>
+                <note xml:id="n3-2" pname="g" oct="4" dur="8"><verse n="1"><syl>a</syl></verse></note>
+                <note xml:id="n3-3" pname="g" oct="4" dur="8"><verse n="1"><syl>pen</syl></verse></note>
+                <note xml:id="n3-4" pname="g" oct="4" dur="8"><verse n="1"><syl>ny</syl></verse></note>
+                <note xml:id="n3-5" pname="a" oct="4" dur="8"><verse n="1"><syl>two</syl></verse></note>
+                <note xml:id="n3-6" pname="a" oct="4" dur="8"><verse n="1"><syl>a</syl></verse></note>
+                <note xml:id="n3-7" pname="a" oct="4" dur="8"><verse n="1"><syl>pen</syl></verse></note>
+                <note xml:id="n3-8" pname="a" oct="4" dur="8"><verse n="1"><syl>ny</syl></verse></note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b3-1" pname="g" oct="2" dur="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="4" xml:id="m4" right="rptend">
+              <staff n="1"><layer n="1">
+                <note xml:id="n4-1" pname="b" oct="4" dur="4"><verse n="1"><syl>Hot</syl></verse></note>
+                <note xml:id="n4-2" pname="a" oct="4" dur="4"><verse n="1"><syl>cross</syl></verse></note>
+                <note xml:id="n4-3" pname="g" oct="4" dur="2"><verse n="1"><syl>buns</syl></verse></note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b4-1" pname="g" oct="2" dur="2"/><note xml:id="b4-2" pname="d" oct="3" dur="2"/>
+              </layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

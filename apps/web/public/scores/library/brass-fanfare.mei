@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Brass Fanfare</title>
+        <composer>ScoreStudio Demo</composer>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="4" meter.unit="4" key.sig="2f">
+            <staffGrp symbol="bracket">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2"
+                        midi.instrname="trumpet"     label="Tpt. 1"/>
+              <staffDef n="2" lines="5" clef.shape="G" clef.line="2"
+                        midi.instrname="trumpet"     label="Tpt. 2"/>
+              <staffDef n="3" lines="5" clef.shape="G" clef.line="2"
+                        midi.instrname="french-horn" label="Hn."/>
+              <staffDef n="4" lines="5" clef.shape="F" clef.line="4"
+                        midi.instrname="trombone"    label="Tbn."/>
+              <staffDef n="5" lines="5" clef.shape="F" clef.line="4"
+                        midi.instrname="tuba"        label="Tba."/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" xml:id="m1">
+              <tempo place="above" staff="1" tstamp="1" midi.bpm="108">Maestoso</tempo>
+              <staff n="1"><layer n="1">
+                <note xml:id="t1m1n1" pname="b" oct="4" accid="f" dur="4" dots="1"/>
+                <note xml:id="t1m1n2" pname="b" oct="4" accid="f" dur="8"/>
+                <note xml:id="t1m1n3" pname="d" oct="5" dur="4"/>
+                <note xml:id="t1m1n4" pname="f" oct="5" dur="4"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="t2m1n1" pname="d" oct="4" dur="4" dots="1"/>
+                <note xml:id="t2m1n2" pname="d" oct="4" dur="8"/>
+                <note xml:id="t2m1n3" pname="f" oct="4" dur="4"/>
+                <note xml:id="t2m1n4" pname="b" oct="4" accid="f" dur="4"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="hnm1n1" pname="b" oct="3" accid="f" dur="2"/>
+                <note xml:id="hnm1n2" pname="d" oct="4" dur="2"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="tbm1n1" pname="b" oct="2" accid="f" dur="2"/>
+                <note xml:id="tbm1n2" pname="f" oct="3" dur="2"/>
+              </layer></staff>
+              <staff n="5"><layer n="1">
+                <note xml:id="tum1n1" pname="b" oct="1" accid="f" dur="1"/>
+              </layer></staff>
+            </measure>
+
+            <measure n="2" xml:id="m2">
+              <staff n="1"><layer n="1">
+                <note xml:id="t1m2n1" pname="b" oct="5" accid="f" dur="2"/>
+                <note xml:id="t1m2n2" pname="a" oct="5" accid="f" dur="4"/>
+                <note xml:id="t1m2n3" pname="g" oct="5" dur="4"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="t2m2n1" pname="d" oct="5" dur="2"/>
+                <note xml:id="t2m2n2" pname="c" oct="5" dur="4"/>
+                <note xml:id="t2m2n3" pname="b" oct="4" accid="f" dur="4"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="hnm2n1" pname="f" oct="4" dur="2"/>
+                <note xml:id="hnm2n2" pname="e" oct="4" accid="f" dur="2"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="tbm2n1" pname="b" oct="3" accid="f" dur="2"/>
+                <note xml:id="tbm2n2" pname="a" oct="3" accid="f" dur="2"/>
+              </layer></staff>
+              <staff n="5"><layer n="1">
+                <note xml:id="tum2n1" pname="e" oct="2" accid="f" dur="1"/>
+              </layer></staff>
+            </measure>
+
+            <measure n="3" xml:id="m3">
+              <staff n="1"><layer n="1">
+                <note xml:id="t1m3n1" pname="f" oct="5" dur="4"/>
+                <note xml:id="t1m3n2" pname="d" oct="5" dur="4"/>
+                <note xml:id="t1m3n3" pname="b" oct="4" accid="f" dur="2"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="t2m3n1" pname="b" oct="4" accid="f" dur="4"/>
+                <note xml:id="t2m3n2" pname="g" oct="4" dur="4"/>
+                <note xml:id="t2m3n3" pname="f" oct="4" dur="2"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="hnm3n1" pname="d" oct="4" dur="4"/>
+                <note xml:id="hnm3n2" pname="b" oct="3" accid="f" dur="4"/>
+                <note xml:id="hnm3n3" pname="d" oct="4" dur="2"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="tbm3n1" pname="b" oct="3" accid="f" dur="4"/>
+                <note xml:id="tbm3n2" pname="f" oct="3" dur="4"/>
+                <note xml:id="tbm3n3" pname="b" oct="2" accid="f" dur="2"/>
+              </layer></staff>
+              <staff n="5"><layer n="1">
+                <note xml:id="tum3n1" pname="b" oct="1" accid="f" dur="2"/>
+                <note xml:id="tum3n2" pname="f" oct="2" dur="2"/>
+              </layer></staff>
+            </measure>
+
+            <measure n="4" xml:id="m4" right="end">
+              <staff n="1"><layer n="1">
+                <chord xml:id="t1m4c1" dur="1">
+                  <note pname="b" oct="4" accid="f"/>
+                  <note pname="d" oct="5"/>
+                  <note pname="f" oct="5"/>
+                </chord>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <chord xml:id="t2m4c1" dur="1">
+                  <note pname="d" oct="4"/>
+                  <note pname="f" oct="4"/>
+                </chord>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="hnm4n1" pname="b" oct="3" accid="f" dur="1"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="tbm4n1" pname="f" oct="3" dur="1"/>
+              </layer></staff>
+              <staff n="5"><layer n="1">
+                <note xml:id="tum4n1" pname="b" oct="1" accid="f" dur="1"/>
+              </layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

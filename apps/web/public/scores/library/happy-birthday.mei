@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Happy Birthday to You</title>
+        <composer>Traditional (Patty and Mildred Hill, 1893)</composer>
+      </titleStmt>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="3" meter.unit="4" key.sig="1s">
+            <staffGrp symbol="brace" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2"
+                        label="Piano" midi.instrname="Piano"/>
+              <staffDef n="2" lines="5" clef.shape="F" clef.line="4"
+                        label=" " midi.instrname="Piano"/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <!-- Pickup -->
+            <measure n="0" xml:id="m0">
+              <staff n="1"><layer n="1">
+                <note xml:id="n0-1" pname="g" oct="4" dur="4">
+                  <verse n="1"><syl>Hap</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <rest dur="4"/>
+              </layer></staff>
+            </measure>
+            <measure n="1" xml:id="m1">
+              <staff n="1"><layer n="1">
+                <note xml:id="n1-1" pname="g" oct="4" dur="4">
+                  <verse n="1"><syl>py</syl></verse>
+                </note>
+                <note xml:id="n1-2" pname="a" oct="4" dur="4">
+                  <verse n="1"><syl>birth</syl></verse>
+                </note>
+                <note xml:id="n1-3" pname="g" oct="4" dur="4">
+                  <verse n="1"><syl>day</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b1-1" pname="d" oct="3" dur="2"/>
+                <note xml:id="b1-2" pname="g" oct="2" dur="4"/>
+              </layer></staff>
+            </measure>
+            <measure n="2" xml:id="m2">
+              <staff n="1"><layer n="1">
+                <note xml:id="n2-1" pname="c" oct="5" dur="4">
+                  <verse n="1"><syl>to</syl></verse>
+                </note>
+                <note xml:id="n2-2" pname="b" oct="4" dur="2">
+                  <verse n="1"><syl>you</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b2-1" pname="c" oct="3" dur="4"/>
+                <note xml:id="b2-2" pname="g" oct="2" dur="2"/>
+              </layer></staff>
+            </measure>
+            <measure n="3" xml:id="m3">
+              <staff n="1"><layer n="1">
+                <note xml:id="n3-1" pname="g" oct="4" dur="4">
+                  <verse n="1"><syl>Hap</syl></verse>
+                </note>
+                <note xml:id="n3-2" pname="g" oct="4" dur="4">
+                  <verse n="1"><syl>py</syl></verse>
+                </note>
+                <note xml:id="n3-3" pname="d" oct="5" dur="4">
+                  <verse n="1"><syl>birth</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b3-1" pname="g" oct="2" dur="2"/>
+                <note xml:id="b3-2" pname="d" oct="3" dur="4"/>
+              </layer></staff>
+            </measure>
+            <measure n="4" xml:id="m4">
+              <staff n="1"><layer n="1">
+                <note xml:id="n4-1" pname="c" oct="5" dur="4">
+                  <verse n="1"><syl>day</syl></verse>
+                </note>
+                <note xml:id="n4-2" pname="b" oct="4" dur="2">
+                  <verse n="1"><syl>to</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b4-1" pname="c" oct="3" dur="4"/>
+                <note xml:id="b4-2" pname="g" oct="2" dur="2"/>
+              </layer></staff>
+            </measure>
+            <measure n="5" xml:id="m5">
+              <staff n="1"><layer n="1">
+                <note xml:id="n5-1" pname="g" oct="4" dur="4">
+                  <verse n="1"><syl>you</syl></verse>
+                </note>
+                <note xml:id="n5-2" pname="g" oct="5" dur="4">
+                  <verse n="1"><syl>Hap</syl></verse>
+                </note>
+                <note xml:id="n5-3" pname="e" oct="5" dur="4">
+                  <verse n="1"><syl>py</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b5-1" pname="g" oct="2" dur="4"/>
+                <note xml:id="b5-2" pname="g" oct="2" dur="2"/>
+              </layer></staff>
+            </measure>
+            <measure n="6" xml:id="m6">
+              <staff n="1"><layer n="1">
+                <note xml:id="n6-1" pname="c" oct="5" dur="4">
+                  <verse n="1"><syl>birth</syl></verse>
+                </note>
+                <note xml:id="n6-2" pname="b" oct="4" dur="4">
+                  <verse n="1"><syl>day</syl></verse>
+                </note>
+                <note xml:id="n6-3" pname="a" oct="4" dur="4">
+                  <verse n="1"><syl>dear</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b6-1" pname="c" oct="3" dur="4"/>
+                <note xml:id="b6-2" pname="e" oct="3" dur="4"/>
+                <note xml:id="b6-3" pname="a" oct="3" dur="4"/>
+              </layer></staff>
+            </measure>
+            <measure n="7" xml:id="m7">
+              <staff n="1"><layer n="1">
+                <note xml:id="n7-1" pname="f" oct="5" dur="4">
+                  <verse n="1"><syl>friend</syl></verse>
+                </note>
+                <note xml:id="n7-2" pname="f" oct="5" dur="4"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b7-1" pname="d" oct="3" dur="4"/>
+                <note xml:id="b7-2" pname="a" oct="2" dur="4"/>
+                <rest dur="4"/>
+              </layer></staff>
+            </measure>
+            <measure n="8" xml:id="m8">
+              <staff n="1"><layer n="1">
+                <note xml:id="n8-1" pname="e" oct="5" dur="4">
+                  <verse n="1"><syl>Hap</syl></verse>
+                </note>
+                <note xml:id="n8-2" pname="c" oct="5" dur="4">
+                  <verse n="1"><syl>py</syl></verse>
+                </note>
+                <note xml:id="n8-3" pname="d" oct="5" dur="4">
+                  <verse n="1"><syl>birth</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b8-1" pname="c" oct="3" dur="4"/>
+                <note xml:id="b8-2" pname="e" oct="3" dur="4"/>
+                <note xml:id="b8-3" pname="g" oct="3" dur="4"/>
+              </layer></staff>
+            </measure>
+            <measure n="9" xml:id="m9">
+              <staff n="1"><layer n="1">
+                <note xml:id="n9-1" pname="c" oct="5" dur="2" dots="1">
+                  <verse n="1"><syl>you</syl></verse>
+                </note>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b9-1" pname="c" oct="3" dur="2" dots="1"/>
+              </layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

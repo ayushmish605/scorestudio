@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Eine Kleine Nachtmusik — String Quartet (excerpt)</title>
+        <composer>W.A. Mozart</composer>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="4" meter.unit="4" key.sig="1s">
+            <staffGrp symbol="bracket">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2"
+                        midi.instrname="violin" label="Vln. 1"/>
+              <staffDef n="2" lines="5" clef.shape="G" clef.line="2"
+                        midi.instrname="violin" label="Vln. 2"/>
+              <staffDef n="3" lines="5" clef.shape="C" clef.line="3"
+                        midi.instrname="viola" label="Vla."/>
+              <staffDef n="4" lines="5" clef.shape="F" clef.line="4"
+                        midi.instrname="cello" label="Vc."/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" xml:id="m1">
+              <tempo place="above" staff="1" tstamp="1" midi.bpm="124">Allegro</tempo>
+              <staff n="1"><layer n="1">
+                <note xml:id="v1m1n1" pname="g" oct="4" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="v1m1n2" pname="d" oct="5" dur="8"/>
+                <note xml:id="v1m1n3" pname="g" oct="4" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="v1m1n4" pname="d" oct="5" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="v2m1n1" pname="g" oct="4" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="v2m1n2" pname="b" oct="4" dur="8"/>
+                <note xml:id="v2m1n3" pname="g" oct="4" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="v2m1n4" pname="b" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="vam1n1" pname="g" oct="3" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="vam1n2" pname="g" oct="3" dur="8"/>
+                <note xml:id="vam1n3" pname="g" oct="3" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="vam1n4" pname="g" oct="3" dur="8"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="vcm1n1" pname="g" oct="2" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="vcm1n2" pname="g" oct="2" dur="8"/>
+                <note xml:id="vcm1n3" pname="g" oct="2" dur="4"/>
+                <rest dur="8"/>
+                <note xml:id="vcm1n4" pname="g" oct="2" dur="8"/>
+              </layer></staff>
+            </measure>
+
+            <measure n="2" xml:id="m2">
+              <staff n="1"><layer n="1">
+                <note xml:id="v1m2n1" pname="g" oct="4" dur="8"/>
+                <note xml:id="v1m2n2" pname="d" oct="5" dur="8"/>
+                <note xml:id="v1m2n3" pname="g" oct="5" dur="4"/>
+                <note xml:id="v1m2n4" pname="f" oct="5" accid="s" dur="8"/>
+                <note xml:id="v1m2n5" pname="e" oct="5" dur="8"/>
+                <note xml:id="v1m2n6" pname="d" oct="5" dur="8"/>
+                <note xml:id="v1m2n7" pname="c" oct="5" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="v2m2n1" pname="b" oct="4" dur="2"/>
+                <note xml:id="v2m2n2" pname="a" oct="4" dur="2"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="vam2n1" pname="d" oct="4" dur="2"/>
+                <note xml:id="vam2n2" pname="d" oct="4" dur="2"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="vcm2n1" pname="g" oct="2" dur="2"/>
+                <note xml:id="vcm2n2" pname="d" oct="3" dur="2"/>
+              </layer></staff>
+            </measure>
+
+            <measure n="3" xml:id="m3">
+              <staff n="1"><layer n="1">
+                <note xml:id="v1m3n1" pname="b" oct="4" dur="2"/>
+                <note xml:id="v1m3n2" pname="a" oct="4" dur="4"/>
+                <note xml:id="v1m3n3" pname="g" oct="4" dur="4"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="v2m3n1" pname="g" oct="4" dur="2"/>
+                <note xml:id="v2m3n2" pname="f" oct="4" accid="s" dur="4"/>
+                <note xml:id="v2m3n3" pname="d" oct="4" dur="4"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="vam3n1" pname="d" oct="4" dur="2"/>
+                <note xml:id="vam3n2" pname="d" oct="4" dur="2"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="vcm3n1" pname="g" oct="2" dur="2"/>
+                <note xml:id="vcm3n2" pname="g" oct="2" dur="2"/>
+              </layer></staff>
+            </measure>
+
+            <measure n="4" xml:id="m4" right="end">
+              <staff n="1"><layer n="1">
+                <note xml:id="v1m4n1" pname="d" oct="5" dur="1"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="v2m4n1" pname="g" oct="4" dur="1"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note xml:id="vam4n1" pname="b" oct="3" dur="1"/>
+              </layer></staff>
+              <staff n="4"><layer n="1">
+                <note xml:id="vcm4n1" pname="g" oct="2" dur="1"/>
+              </layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

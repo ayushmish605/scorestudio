@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Turbo
+.turbo/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ML model weights
+*.pt
+*.pth
+*.onnx
+*.ckpt
+ml/**/weights/*
+!ml/**/weights/.gitkeep
+
+# IDE
+.DS_Store
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Type checking
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/

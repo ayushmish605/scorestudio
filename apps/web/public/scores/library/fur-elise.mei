@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Für Elise, WoO 59</title>
+        <composer>Ludwig van Beethoven (1810)</composer>
+      </titleStmt>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="3" meter.unit="8" key.sig="0">
+            <staffGrp symbol="brace" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2"
+                        label="Piano" midi.instrname="Piano"/>
+              <staffDef n="2" lines="5" clef.shape="F" clef.line="4"
+                        label=" " midi.instrname="Piano"/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" xml:id="m1">
+              <staff n="1"><layer n="1">
+                <note xml:id="n1-1" pname="e" oct="5" dur="8"/>
+                <note xml:id="n1-2" pname="d" oct="5" dur="8" accid="s" accid.ges="s"/>
+                <note xml:id="n1-3" pname="e" oct="5" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <rest dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="2" xml:id="m2">
+              <staff n="1"><layer n="1">
+                <note xml:id="n2-1" pname="d" oct="5" dur="8" accid="s" accid.ges="s"/>
+                <note xml:id="n2-2" pname="e" oct="5" dur="8"/>
+                <note xml:id="n2-3" pname="b" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <rest dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="3" xml:id="m3">
+              <staff n="1"><layer n="1">
+                <note xml:id="n3-1" pname="d" oct="5" dur="8"/>
+                <note xml:id="n3-2" pname="c" oct="5" dur="8"/>
+                <note xml:id="n3-3" pname="a" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b3-1" pname="a" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="4" xml:id="m4">
+              <staff n="1"><layer n="1">
+                <note xml:id="n4-1" pname="c" oct="4" dur="8"/>
+                <note xml:id="n4-2" pname="e" oct="4" dur="8"/>
+                <note xml:id="n4-3" pname="a" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b4-1" pname="a" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="5" xml:id="m5">
+              <staff n="1"><layer n="1">
+                <note xml:id="n5-1" pname="b" oct="4" dur="4"/>
+                <note xml:id="n5-2" pname="e" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b5-1" pname="e" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="6" xml:id="m6">
+              <staff n="1"><layer n="1">
+                <note xml:id="n6-1" pname="g" oct="4" dur="8" accid="s" accid.ges="s"/>
+                <note xml:id="n6-2" pname="b" oct="4" dur="8"/>
+                <note xml:id="n6-3" pname="c" oct="5" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b6-1" pname="e" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="7" xml:id="m7">
+              <staff n="1"><layer n="1">
+                <note xml:id="n7-1" pname="a" oct="4" dur="4"/>
+                <note xml:id="n7-2" pname="c" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b7-1" pname="a" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="8" xml:id="m8">
+              <staff n="1"><layer n="1">
+                <note xml:id="n8-1" pname="e" oct="4" dur="8"/>
+                <note xml:id="n8-2" pname="a" oct="4" dur="8"/>
+                <note xml:id="n8-3" pname="b" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b8-1" pname="a" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <!-- Repeat of main theme -->
+            <measure n="9" xml:id="m9">
+              <staff n="1"><layer n="1">
+                <note xml:id="n9-1" pname="e" oct="5" dur="8"/>
+                <note xml:id="n9-2" pname="d" oct="5" dur="8" accid="s" accid.ges="s"/>
+                <note xml:id="n9-3" pname="e" oct="5" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <rest dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="10" xml:id="m10">
+              <staff n="1"><layer n="1">
+                <note xml:id="n10-1" pname="d" oct="5" dur="8" accid="s" accid.ges="s"/>
+                <note xml:id="n10-2" pname="e" oct="5" dur="8"/>
+                <note xml:id="n10-3" pname="b" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <rest dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="11" xml:id="m11">
+              <staff n="1"><layer n="1">
+                <note xml:id="n11-1" pname="d" oct="5" dur="8"/>
+                <note xml:id="n11-2" pname="c" oct="5" dur="8"/>
+                <note xml:id="n11-3" pname="a" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b11-1" pname="a" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="12" xml:id="m12">
+              <staff n="1"><layer n="1">
+                <note xml:id="n12-1" pname="c" oct="4" dur="8"/>
+                <note xml:id="n12-2" pname="e" oct="4" dur="8"/>
+                <note xml:id="n12-3" pname="a" oct="4" dur="8"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b12-1" pname="a" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+            <measure n="13" xml:id="m13">
+              <staff n="1"><layer n="1">
+                <note xml:id="n13-1" pname="b" oct="4" dur="4" dots="1"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note xml:id="b13-1" pname="e" oct="2" dur="4" dots="1"/>
+              </layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>
